@@ -1,0 +1,23 @@
+
+<table class="table table-striped">
+  <thead>
+    <tr>
+      <th>Account Number</th>
+      <th>Name</th>
+      <th>Balance</th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+
+
+  <tbody>
+    <tr *ngFor="let acc of accounts">
+      <td>{{ acc.accountNumber}}</td>
+      <td>{{ acc.name }}</td>
+      <td>{{ acc.balance}}</td>
+      <td>
+        <button class="btn btn-info">View</button>
+      </td>
+    </tr>
+  </tbody>
+</table>
